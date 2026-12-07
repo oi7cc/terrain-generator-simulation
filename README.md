@@ -10,3 +10,8 @@ NOTE
 if it says permission denied, just run chmod +x TCSG
 
 you need the my.lua file in the same directory as the TCSG binary file.
+
+!!!FOR ANYONE WHO JUST WANTS TO TEST!!!
+
+you only really need the TCSG file then.
+just run ./TCSG

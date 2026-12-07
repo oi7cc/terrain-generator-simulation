@@ -1,3 +1,5 @@
+!!!THIS IS ONLY IF YOU WANNA MODIFY IT!!!
+
 clone raylib: git clone https://github.com/raysan5/raylib.git
 
 change directory: cd raylib

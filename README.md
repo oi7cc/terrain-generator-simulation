@@ -1,5 +1,6 @@
-clone with: git clone https://github.com/oi7cc/terrain-generator-simulation.git
+clone raylib: git clone https://github.com/raysan5/raylib.git
+change directory: cd raylib
+cmake: cmake -S raylib -B raylib/build -DBUILD_SHARED_LIBS=OFF -DBUILD_EXAMPLES=OFF && cmake --build raylib/build -j$(nproc)
 
-you should have the my.lua file in the same directory as your c file.
-
-at the top of the lua file you are going to find the settings for the terrain.
+NOTE 
+if it says permission denied, just run chmod +x

@@ -13,5 +13,8 @@ you need the my.lua file in the same directory as the TCSG binary file.
 
 !!!FOR ANYONE WHO JUST WANTS TO TEST!!!
 
-you only really need the TCSG file then.
-just run ./TCSG
+you only really need the TCSG file and the my.lua file then.
+
+just run ./TCSG and you should see terrain being generated.
+
+now again, if it says permission denied. just use: chmod +x TCSG

@@ -18,3 +18,5 @@ you only really need the TCSG file and the my.lua file then.
 just run ./TCSG and you should see terrain being generated.
 
 now again, if it says permission denied. just use: chmod +x TCSG
+
+this wont be updated further.
